@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ti4rin — Roblox Developer Portfolio</title>
+  <meta name="description" content="Official fan-portfolio for Ti4rin — Roblox developer. Games, groups, links and contact info.">
+  <style>
+    :root{
+      --bg:#0f1720;
+      --card:#0b1220;
+      --accent1:#7efc6a; /* slime green */
+      --accent2:#9b7eff; /* purple */
+      --muted:#9aa4b2;
+      --glass: rgba(255,255,255,0.04);
+      --maxw:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#071021 0%, #071726 60%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px 20px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{max-width:var(--maxw); width:100%;}
+    header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      margin-bottom:28px;
+    }
+    .avatar{
+      width:112px;
+      height:112px;
+      background:linear-gradient(135deg,var(--accent1),var(--accent2));
+      border-radius:18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:32px;
+      color:#04111a;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.6);
+      flex:0 0 112px;
+    }
+    .title h1{margin:0;font-size:28px;}
+    .title p{margin:6px 0 0;color:var(--muted);}
+    .cta{margin-left:auto; display:flex; gap:10px;}
+    .btn{
+      background:var(--glass);
+      border:1px solid rgba(255,255,255,0.04);
+      padding:10px 14px;
+      border-radius:10px;
+      color:inherit;
+      text-decoration:none;
+      font-weight:600;
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+    }
+    main{display:grid;grid-template-columns:1fr;gap:24px;}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:24px;}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px;border-radius:12px; box-shadow:0 8px 30px rgba(6,10,18,0.6);}
+    .games .game-list{display:flex;flex-direction:column;gap:12px;}
+    .game{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      padding:10px;
+      border-radius:10px;
+      background:linear-gradient(90deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));
+    }
+    .thumb{
+      width:96px;height:64px;border-radius:8px;background:linear-gradient(90deg,var(--accent1),var(--accent2));
+      display:flex;align-items:center;justify-content:center;font-weight:700;color:#062026;
+      flex:0 0 96px;
+    }
+    .game h3{margin:0;font-size:16px}
+    .meta{color:var(--muted);font-size:13px;margin-top:6px}
+    footer{color:var(--muted);font-size:13px;padding:18px;text-align:center;border-radius:10px;}
+    .side .info{display:flex;flex-direction:column;gap:12px;}
+    .socials a{display:flex;gap:10px;align-items:center;padding:8px;border-radius:8px;text-decoration:none;color:inherit;background:linear-gradient(90deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));}
+    pre{background:rgba(0,0,0,0.18);padding:10px;border-radius:8px;overflow:auto;color:var(--muted);font-size:13px}
+    @media(max-width:900px){
+      .grid{grid-template-columns:1fr;}
+      .cta{display:none}
+    }
+    .tag{display:inline-block;padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.03);color:var(--muted);font-weight:600;font-size:12px}
+    .hero{
+      display:flex;gap:14px;align-items:center;
+    }
+    .bio{line-height:1.5;color:#d9e9f7}
+    .replace-note{color:var(--muted);font-size:13px;margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">T4</div>
+      <div class="title">
+        <h1>Ti4rin — Roblox Developer</h1>
+        <p>Cookin' up games • Scripter & designer • Roblox ID: <strong>38933150</strong></p>
+      </div>
+      <div class="cta">
+        <a class="btn" href="https://www.roblox.com/users/38933150/profile" target="_blank" rel="noopener">Roblox Profile</a>
+        <a class="btn" href="https://x.com/Ti4rin" target="_blank" rel="noopener">X / Twitter</a>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card games">
+        <div class="hero">
+          <div style="flex:1">
+            <h2 style="margin:0 0 8px">Games</h2>
+            <p class="replace-note">Below are notable Roblox games associated with Ti4rin. Replace URLs and thumbnails with final assets.</p>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center">
+            <span class="tag">Slime Crushers</span>
+            <span class="tag">Repairing Simulator</span>
+          </div>
+        </div>
+
+        <div class="game-list" style="margin-top:14px">
+          <article class="game">
+            <div class="thumb">SC</div>
+            <div style="flex:1">
+              <h3>Slime Crushers</h3>
+              <div class="meta">Genre: Action / Simulator • Popular title associated with Ti4rin</div>
+              <div style="margin-top:8px;display:flex;gap:8px">
+                <!-- Replace '#' with actual game URL -->
+                <a class="btn" href="#" id="sc-link">Play on Roblox</a>
+                <a class="btn" href="#" id="sc-stats">View Stats</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="game">
+            <div class="thumb">RS</div>
+            <div style="flex:1">
+              <h3>Repairing Simulator</h3>
+              <div class="meta">Genre: Simulator • Mechanics / progression</div>
+              <div style="margin-top:8px;display:flex;gap:8px">
+                <a class="btn" href="#" id="rs-link">Play on Roblox</a>
+                <a class="btn" href="#" id="rs-stats">View Stats</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Example placeholder for more games -->
+          <article class="game">
+            <div class="thumb">+</div>
+            <div style="flex:1">
+              <h3>Other projects</h3>
+              <div class="meta">Add additional creations, collabs, or unreleased prototypes here.</div>
+              <div style="margin-top:8px">
+                <a class="btn" href="#" id="more-link">Add link</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top:18px">
+          <h3 style="margin:0 0 8px">Development Notes</h3>
+          <p class="bio">Scripts, mechanics, and design philosophy: Ti4rin focuses on compact, reactive systems — simple controls, satisfying progression loops, and playful visual feedback. Uses Roblox Lua for scripting and collaborates on UI/UX for in-game menus.</p>
+        </div>
+      </section>
+
+      <aside class="card side">
+        <div class="info">
+          <div>
+            <h3 style="margin:0 0 6px">About Ti4rin</h3>
+            <div class="meta">Roblox developer, forum contributor, group owner.</div>
+            <p class="replace-note">Public bio data is limited. Add quotes, join date, or a short personal message here.</p>
+          </div>
+
+          <div>
+            <h4 style="margin:8px 0 6px">Groups</h4>
+            <div class="meta">Slime Crushers (group), Tiarin's House</div>
+          </div>
+
+          <div>
+            <h4 style="margin:8px 0 6px">Links</h4>
+            <div class="socials" style="display:flex;flex-direction:column;gap:8px">
+              <a href="https://www.roblox.com/users/38933150/profile" target="_blank" rel="noopener">Roblox Profile</a>
+              <a href="https://devforum.roblox.com/u/ti4rin/summary" target="_blank" rel="noopener">DevForum</a>
+              <a href="https://x.com/Ti4rin" target="_blank" rel="noopener">X / Twitter</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 style="margin:8px 0 6px">Contact</h4>
+            <div class="meta">Add Discord or business email here (example: <code>discord#1234</code>)</div>
+          </div>
+
+          <div>
+            <h4 style="margin:8px 0 6px">Quick embed</h4>
+            <pre>// Example: Replace with an embed script from Rolimons or Roblox
+fetch('https://api.example.com/game/stats').then(r=>r.json()).then(console.log)</pre>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="card" style="margin-top:18px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>Made with ♥ for Ti4rin — Fan portfolio (Roblox-focused)</div>
+        <div style="color:var(--muted)">Roblox ID: 38933150 • Generated: <!--DATE--> </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple JS to auto-fill date and demo placeholders.
+    document.querySelector('footer').innerHTML = document.querySelector('footer').innerHTML.replace('<!--DATE-->', new Date().toLocaleDateString('en-GB'));
+
+    // NOTE: Replace '#' with actual Roblox game URLs. Example format:
+    // https://www.roblox.com/games/GAME_ID/GAME-NAME
+    // If you want, I can try to auto-fill exact game links (requires web lookup).
+    // For now these are placeholders.
+    const placeholders = {
+      "sc-link":"https://www.roblox.com/search?q=Slime%20Crushers",
+      "rs-link":"https://www.roblox.com/search?q=Repairing%20Simulator",
+      "sc-stats":"https://www.rolimons.com/search?query=Slime%20Crushers",
+      "rs-stats":"https://www.rolimons.com/search?query=Repairing%20Simulator",
+      "more-link":"https://www.roblox.com/games"
+    };
+    Object.keys(placeholders).forEach(id=>{
+      const el = document.getElementById(id);
+      if(el) el.href = placeholders[id];
+    });
+  </script>
+</body>
+</html>
